@@ -1,0 +1,273 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #55555500;
+}
+
+header{
+    background-color: #333333;
+    width: 100%;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    height: 32px;
+    position: fixed;
+    z-index: 5;
+}
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    top: 7px;
+}
+
+nav li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.ul2 li :hover{
+    color: #a5a5a5;
+}
+
+.li1 :hover{
+    color: #a5a5a5;
+}
+
+.li2 :hover{
+    color: #a5a5a5;
+}
+
+.li3 :hover{
+    color: #a5a5a5;
+}
+
+.log1, .log2, .log4{
+    width: 40px;
+    height: 35px;
+    position: relative;
+    left: 320px;
+    white-space: 20px;
+    bottom: 82px;
+}
+
+.ul2{
+    position: relative;
+    top: 20px;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+}
+
+section{
+    padding: 20px;
+    position: relative;
+    top: 90px;
+}
+
+h1, h2, .h21{
+    position: relative;
+    top: -8px;
+    color: #333;
+}
+
+.prduits{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.produit{
+    background-color: #f7f7f7;
+    border: 1px solid #ddd;
+    margin: 20px;
+    padding: 20px;
+    width: calc(33.33% - 20px);
+}
+
+.produit img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+button{
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #555;
+}
+
+@media (max-width: 1200px){
+    .produit{
+        width: calc(50% - 20px);
+    }
+
+}
+
+@media (max-width: 768px){
+    .produit{
+        width: calc(85% - 20px);
+    }
+    nav ul{
+        flex-direction: column;
+    }
+    nav li{
+        margin-right: 3;
+        position: relative;
+        left: -90px;
+    }
+    .log1, .log2, .log4{
+        width: 35px;
+        height: 30px;
+        position: relative;
+        left: 240px;
+        white-space: 20px;
+        bottom: 48px;
+    }
+}
+
+@media (max-width: 480px){
+    header{
+        padding: 10px;
+    }
+    section{
+        padding: 10px;
+    }
+    .produits{
+        padding: 10px;
+    }
+    .produit{
+        padding: 10px;
+        width: calc(42.5% - 20px);
+    }
+    button{
+        padding: 5px 10px;
+    }
+}
+
+span{
+    position: relative;
+    top: 30px;
+    width: 100%;
+}
+
+span ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+    top: 78px;
+    left: 90px;
+    width: 70%
+}
+
+h2{
+    color: rgb(64, 54, 126);
+    position: relative;
+    top: 45px;
+    right:5px;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 27px;
+ }
+
+.divspan1{
+    display: block;
+    width: 0px;
+    height: 20px;
+}
+
+.img1{
+    width: 170px;
+    height: 170px;
+    border-radius: 90% 90% 90% 90%;
+    position: relative;
+    top: -10px;
+    left: -45px;
+
+} 
+
+.p1, .p2, .p3, .p4{
+    width: 180px;
+    position: relative;
+    top: -20px;
+    right: 46px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.im1, .im2, .im3, .im4{
+    float: left;
+    color: rgb(64, 54, 126);
+    
+}
+
+.Contact{
+    position: relatuve;
+    top: 290px;
+}
+
+ul{
+    list-style: none;
+}
+
+.p1, .p2, .p3, .p4{
+    position: relative;
+    right: 46px;
+}
+
+span a{
+    text-decoration: solid;
+    font-size: small;
+}
+
+form{
+    position: relative;
+    top: 80px;
+}
+
+footer{
+    background-color: #333333;
+    height: 320px;
+    width: 100%;
+    position: relative;
+    left: -3px;
+    top: 380px;
+}
+
+.footerUl{
+  width: 132px;
+  position: relative;
+  left: 20px;
+  top: 70px;
+}
+
+a{
+    text-decoration: solid;
+    color: black;
+    
+    font-weight: bold;
+}
+
+a:hover{
+    color: #a5a5a5;
+}
+
+.signature{
+    position: relative;
+    top: 150px;
+    text-align: center;
+    
+}
